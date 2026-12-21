@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="面向留学生的课表、作业与个人生活管理应用">
+<!-- ACCOUNT_CONTEXT -->
+<title>留学生活手册</title>
+<meta name="apple-mobile-web-app-title" content="留学手册">
+<meta name="theme-color" content="#440444">
+<link rel="manifest" href="manifest.webmanifest?v=study-journal">
+<link rel="icon" type="image/png" href="icon-192.png?v=study-journal">
+<link rel="apple-touch-icon" href="icon-192.png?v=study-journal">
+<link rel="stylesheet" href="style.css?v=sync-review">
+<script src="footprint-data.js?v=1" defer></script>
+<script src="app.js?v=sync-review" defer></script>
+</head>
+<body>
+<aside>
+<div class="brand"><img class="brand-icon" src="icon-192.png?v=study-journal" alt="" width="44" height="44"><div id="brandSchool">留学生活手册</div></div>
+<nav aria-label="主导航" data-ui-aria="主导航" id="nav"></nav>
+<div class="profile"><span aria-hidden="true">◈</span><div id="profileSummary">我的档案</div></div>
+</aside>
+<main>
+<header><div><div id="breadcrumb"></div><span id="syncStatus" role="status">正在连接云端…</span></div><div class="header-actions"><button id="settings" class="link" type="button" data-add="profile" disabled data-ui-label="个人设置">个人设置</button><a class="link" href="/signout-with-chatgpt" target="_top" data-ui-label="退出登录">退出登录</a><button class="primary" id="add" disabled data-ui-label="＋ 快速添加">＋ 快速添加</button></div></header>
+<div id="content">正在读取你的记录…</div>
+<footer><span data-ui-label="留学生活手册">留学生活手册</span></footer>
+</main>
+<nav id="mobileNav" aria-label="手机主导航" data-ui-aria="手机主导航" hidden></nav>
+<dialog id="dialog">
+<form id="form"><div class="dialog-head"><h2 id="formTitle"></h2><button aria-label="关闭" data-ui-aria="关闭" type="button" id="close">×</button></div>
+<div id="fields"></div><p id="formSyncError" role="status"></p><div class="form-actions"><button type="button" class="delete" id="remove" data-ui-label="删除">删除</button><button class="primary" data-ui-label="保存">保存</button></div></form>
+</dialog>
+<dialog id="syncReview" aria-labelledby="syncReviewTitle"><form id="syncReviewForm"><h2 id="syncReviewTitle"></h2>
+<p id="syncReviewHint"></p><div id="syncReviewItems"></div><div class="form-actions">
+<button type="button" class="link" id="syncReviewCancel">返回继续编辑</button><button type="submit" class="link" id="syncReviewCloud" value="remote">使用云端</button><button type="submit" class="primary" id="syncReviewSave" value="local">保留我的修改</button>
+</div></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS registration_emails (
+ user_id TEXT PRIMARY KEY NOT NULL REFERENCES journal(user_id) ON DELETE CASCADE,
+ email TEXT NOT NULL
+);
